@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    color: white;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide:nth-child(1) {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+.slide:nth-child(2) {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.slide:nth-child(3) {
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.slide:nth-child(4) {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.big {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+p {
+    font-size: 1.2rem;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    margin: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes {
+    background: white;
+    color: #ff4b5c;
+}
+
+.no {
+    background: rgba(255,255,255,0.3);
+    color: white;
+}
+
+.navigation {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+.navigation button {
+    background: rgba(0,0,0,0.4);
+    color: white;
+}
+
+.heart {
+    position: fixed;
+    top: -10px;
+    font-size: 24px;
+    animation: fall linear forwards;
+    z-index: 999;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
